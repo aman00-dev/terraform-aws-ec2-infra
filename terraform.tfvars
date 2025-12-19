@@ -1,0 +1,1 @@
+ami_id = "ami-07b0c09aab6e66ee9"
